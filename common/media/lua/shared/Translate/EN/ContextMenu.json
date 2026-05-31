@@ -1,0 +1,9 @@
+{
+    "ContextMenu_BlobsCharger_InsertBattery": "Insert Battery",
+    "ContextMenu_BlobsCharger_RemoveBattery": "Remove Battery",
+    "ContextMenu_BlobsCharger_Battery": "Battery",
+    "ContextMenu_BlobsCharger_Charger": "Charger",
+    "ContextMenu_BlobsCharger_NoPower": "No Power",
+    "ContextMenu_BlobsCharger_NoBatteries": "No Batteries",
+    "ContextMenu_BlobsCharger_NoPowerNotCharging": "No Power, Not Charging"
+}

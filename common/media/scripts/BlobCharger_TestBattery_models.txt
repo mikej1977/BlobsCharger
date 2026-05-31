@@ -1,0 +1,26 @@
+module blobsBob
+{
+    model blobTestBattery {
+        mesh = WorldItems/Battery,
+        texture = WorldItems/Battery,
+        scale = 3,
+    }
+
+    model blobTestCharger {
+        mesh = WorldItems/Amplifier,
+        texture = WorldItems/Amplifier,
+        scale = 1,
+    }
+
+    model blobTestCharger_Charging {
+        mesh = WorldItems/Amplifier,
+        texture = WorldItems/Amplifier,
+        scale = 2,
+    }
+
+    model blobTestCharger_Full {
+        mesh = WorldItems/Amplifier,
+        texture = WorldItems/Amplifier,
+        scale = 5,
+    }
+}

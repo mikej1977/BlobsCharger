@@ -1,0 +1,42 @@
+module blobsBob
+{
+    item TestBattery
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:drainable,
+        Weight = 0.1,
+        Icon = Battery,
+        MetalValue = 1.0,
+        UseDelta = 0.007,
+        UseWhileEquipped = false,
+        cantBeConsolided = true,
+        WorldStaticModel = blobTestBattery,
+        Tags = base:hasmetal,
+    }
+
+    item BigAssBattery
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:drainable,
+        Weight = 5,
+        Icon = Battery,
+        MetalValue = 1.0,
+        UseDelta = 0.007,
+        UseWhileEquipped = false,
+        cantBeConsolided = true,
+        WorldStaticModel = blobTestBattery,
+        Tags = base:hasmetal,
+    }
+
+    item TestCharger
+    {
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        Weight = 0.3,
+        OnCreate = BlobBatteryCharger.onCreateCharger,
+        Icon = Amplifier,
+        MetalValue = 8.0,
+        WorldStaticModel = blobTestCharger,
+        Tags = base:hasmetal,
+    }
+}
